@@ -1,0 +1,12 @@
+{
+    "Server":  "192.168.43.192",
+    "TcpPort":  3240,
+    "SshUser":  "root",
+    "SshKey":  "",
+    "Devices":  [
+                    {
+                        "Name":  "HID 复合设备（鼠标/键盘）",
+                        "VidPid":  "30fa:1701"
+                    }
+                ]
+}
